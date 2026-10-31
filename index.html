@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <title>Positivus</title>
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav_logo">
+            <img src="assets/images/logo.png" alt="Positivus">
+        </div>
+        <div class="nav_anchors">
+            <a href="#"> About Us </a>
+            <a href="#services"> Services </a>
+            <a href="#"> Use Cases </a>
+            <a href="#"> Pricing </a>
+            <a href="#"> Blog </a>
+            <button> Request a quote </button>
+        </div>
+        <div class="nav_icon">
+            <img src="assets/images/icon.png" alt="Menu">
+        </div>
+    </nav>
+
+    <!-- one image for both layouts, on mobile css moves it under the heading -->
+    <section class="section_1">
+
+        <div class="section_1_text">
+            <h1> Navigating the digital landscape for success </h1>
+            <p> Our digital marketing agency helps businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation. </p>
+            <button> Book a consultation </button>
+        </div>
+        <img class="section_1_img" src="assets/images/illustration.png" alt="Megaphone surrounded by social media icons">
+    </section>
+
+    <!-- desktop shows the first 6 logos, mobile scrolls through all of them -->
+    <section class="section_2">
+        <div class="slider">
+            <img src="assets/images/company logo 1.png" alt="Amazon">
+            <img src="assets/images/company logo 2.png" alt="Dribbble">
+            <img src="assets/images/company logo 3.png" alt="HubSpot">
+            <img src="assets/images/company logo 4.png" alt="Notion">
+            <img src="assets/images/company logo 5.png" alt="Netflix">
+            <img src="assets/images/company logo 6.png" alt="Zoom">
+
+            <img src="assets/images/company logo 1.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 2.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 3.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 4.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 5.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 6.png" alt="" aria-hidden="true">
+
+            <img src="assets/images/company logo 1.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 2.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 3.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 4.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 5.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 6.png" alt="" aria-hidden="true">
+
+            <img src="assets/images/company logo 1.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 2.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 3.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 4.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 5.png" alt="" aria-hidden="true">
+            <img src="assets/images/company logo 6.png" alt="" aria-hidden="true">
+        </div>
+    </section>
+
+    <section class="section_3" id="services">
+        <div>
+            <h2> Services </h2>
+        </div>
+        <div>
+            <p> At our digital marketing agency, we offer a range of services to help businesses grow and succeed online. These services include: </p>
+        </div>
+    </section>
+
+    <section class="section_4">
+
+        <div class="grey_card">
+            <div class="grey_card_text">
+                <div>
+                    <h2> Search engine optimization </h2>
+                </div>
+                <div>
+                    <a href="#">
+                        <img src="assets/images/arrow icon.png" alt="">
+                        <span> Learn more </span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <img class="grey_card_illustration"  src="assets/images/grey card illustration.png" alt="Magnifying glass over a search results page">
+            </div>
+        </div>
+
+        <div class="green_card">
+            <div class="green_card_text">
+                <div>
+                    <h2> Pay-per-click advertising </h2>
+                </div>
+                <div>
+                    <a href="#">
+                        <img src="assets/images/arrow icon.png" alt="">
+                        <span> Learn more </span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <img class="green_card_illustration"  src="assets/images/green card illustration.png" alt="Cursor clicking on an ad">
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section_4_cta">
+        <div>
+            <h2> Let's make things happen </h2>
+        </div>
+        <div>
+            <p> Contact us today to learn more about how our digital marketing services can help your business grow and succeed online. </p>
+        </div>
+        <div>
+            <button> Get your proposal </button>
+        </div>
+    </section>
+
+    <section class="section_5">
+        <div class="section_5_heading">
+            <h2> Our Working Process </h2>
+        </div>
+        <div class="section_5_text">
+            <p> Step-by-Step Guide to Achieving Your Business Goals </p>
+        </div>
+    </section>
+
+    <!-- accordion, script.js opens and closes these -->
+    <section class="section_6">
+
+        <div class="section_6_step open">
+            <div class="section_6_step_heading">
+                <div class="section_6_step_title">
+                    <span class="step_number"> 01 </span>
+                    <h3> Consultation </h3>
+                </div>
+                <button class="step_toggle" aria-expanded="true" aria-label="Toggle step">
+                    <img src="assets/images/minus.png" alt="">
+                </button>
+            </div>
+            <div class="section_6_step_text">
+                <hr>
+                <p> During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements. </p>
+            </div>
+        </div>
+
+        <div class="section_6_step">
+            <div class="section_6_step_heading">
+                <div class="section_6_step_title">
+                    <span class="step_number"> 02 </span>
+                    <h3> Research and Strategy Development </h3>
+                </div>
+                <button class="step_toggle" aria-expanded="false" aria-label="Toggle step">
+                    <img src="assets/images/plus.png" alt="">
+                </button>
+            </div>
+            <div class="section_6_step_text">
+                <hr>
+                <p> We research your market, your competitors and your audience, then turn what we find into a clear strategy with goals, channels and a timeline you can actually follow. </p>
+            </div>
+        </div>
+
+        <div class="section_6_step">
+            <div class="section_6_step_heading">
+                <div class="section_6_step_title">
+                    <span class="step_number"> 03 </span>
+                    <h3> Implementation </h3>
+                </div>
+                <button class="step_toggle" aria-expanded="false" aria-label="Toggle step">
+                    <img src="assets/images/plus.png" alt="">
+                </button>
+            </div>
+            <div class="section_6_step_text">
+                <hr>
+                <p> Our team puts the strategy into action, setting up campaigns, publishing content and optimizing your website so everything is live and working together. </p>
+            </div>
+        </div>
+
+        <div class="section_6_step">
+            <div class="section_6_step_heading">
+                <div class="section_6_step_title">
+                    <span class="step_number"> 04 </span>
+                    <h3> Monitoring and Optimization </h3>
+                </div>
+                <button class="step_toggle" aria-expanded="false" aria-label="Toggle step">
+                    <img src="assets/images/plus.png" alt="">
+                </button>
+            </div>
+            <div class="section_6_step_text">
+                <hr>
+                <p> We keep a close eye on performance and adjust budgets, keywords and creatives as the data comes in, so your results keep getting better over time. </p>
+            </div>
+        </div>
+
+        <div class="section_6_step">
+            <div class="section_6_step_heading">
+                <div class="section_6_step_title">
+                    <span class="step_number"> 05 </span>
+                    <h3> Reporting and Communication </h3>
+                </div>
+                <button class="step_toggle" aria-expanded="false" aria-label="Toggle step">
+                    <img src="assets/images/plus.png" alt="">
+                </button>
+            </div>
+            <div class="section_6_step_text">
+                <hr>
+                <p> You get regular, easy to read reports on what is working and what is not, and you always have a direct line to the people running your campaigns. </p>
+            </div>
+        </div>
+
+        <div class="section_6_step">
+            <div class="section_6_step_heading">
+                <div class="section_6_step_title">
+                    <span class="step_number"> 06 </span>
+                    <h3> Continual Improvement </h3>
+                </div>
+                <button class="step_toggle" aria-expanded="false" aria-label="Toggle step">
+                    <img src="assets/images/plus.png" alt="">
+                </button>
+            </div>
+            <div class="section_6_step_text">
+                <hr>
+                <p> Digital marketing never stands still, so neither do we. We keep testing new ideas and channels to help your business keep growing. </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section_7" id="contact">
+        <div class="section_7_heading">
+            <h2> Contact Us </h2>
+        </div>
+        <div class="section_7_text">
+            <p> Connect with Us: Let's Discuss Your Digital Marketing Needs </p>
+        </div>
+    </section>
+
+    <section class="section_8">
+        <form class="form" action="#" method="POST">
+            <div class="form_selector">
+                <label>
+                    <input type="radio" name="reason_for_contacting" value="Say Hi" required>
+                    Say Hi
+                </label>
+                <label>
+                    <input type="radio" name="reason_for_contacting" value="Get a Quote" required>
+                    Get a Quote
+                </label>
+            </div>
+            <div class="form_input">
+                <div class="form_name">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Name">
+                </div>
+                <div class="form_email">
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form_message">
+                    <label for="message">Message*</label>
+                    <textarea class="message_box" id="message" name="message" rows="5" placeholder="Message" required></textarea>
+                </div>
+            </div>
+            <div class="form_button">
+                <button type="submit"> Send Message </button>
+            </div>
+        </form>
+        <div class="form_illustration">
+            <img src="assets/images/form illustration.png" alt="">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer_top">
+            <img class="footer_logo" src="assets/images/logo.png" alt="Positivus">
+            <div class="footer_links">
+                <a href="#"> About us </a>
+                <a href="#services"> Services </a>
+                <a href="#"> Use Cases </a>
+                <a href="#"> Pricing </a>
+                <a href="#"> Blog </a>
+            </div>
+            <div class="footer_socials">
+                <a href="#" aria-label="LinkedIn"><img src="assets/images/linkedin.png" alt=""></a>
+                <a href="#" aria-label="Facebook"><img src="assets/images/facebook.png" alt=""></a>
+                <a href="#" aria-label="Twitter"><img src="assets/images/twitter.png" alt=""></a>
+            </div>
+        </div>
+
+        <div class="footer_middle">
+            <div class="footer_contact">
+                <h4> Contact us: </h4>
+                <p> Email: info@positivus.com </p>
+                <p> Phone: 555-567-8901 </p>
+                <p> Address: 1234 Main St <br> Moonstone City, Stardust State 12345 </p>
+            </div>
+            <form class="footer_newsletter" action="#">
+                <input type="email" placeholder="Email" aria-label="Email" required>
+                <button type="submit"> Subscribe to news </button>
+            </form>
+        </div>
+
+        <hr class="footer_line">
+
+        <div class="footer_bottom">
+            <p> © 2023 Positivus. All Rights Reserved. </p>
+            <a href="#"> Privacy Policy </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
